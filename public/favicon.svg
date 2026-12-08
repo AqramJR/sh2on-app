@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="متابعة الإجازات">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d3b4f"/>
+      <stop offset="1" stop-color="#176b6e"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#g)"/>
+  <rect x="116" y="136" width="280" height="264" rx="48" fill="none" stroke="#fff" stroke-width="24"/>
+  <path d="M116 210 H396" stroke="#fff" stroke-width="24"/>
+  <rect x="180" y="96" width="28" height="80" rx="14" fill="#fff"/>
+  <rect x="304" y="96" width="28" height="80" rx="14" fill="#fff"/>
+  <circle cx="190" cy="266" r="15" fill="#fff" opacity=".5"/>
+  <circle cx="256" cy="266" r="15" fill="#fff" opacity=".5"/>
+  <circle cx="322" cy="266" r="15" fill="#fff" opacity=".5"/>
+  <path d="M196 334 L240 374 L324 290" fill="none" stroke="#e6b34a" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,236 @@
+/* Dark theme
+   Every design token is swapped here. A few components use hardcoded light
+   surfaces; those are overridden below. The print preview and the printed
+   sheets always keep the light token set, so PDFs never change with the theme. */
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #081116;
+  --bg-deep: #060d11;
+  --surface: #0f1b21;
+  --surface-2: #132229;
+  --surface-3: #172a32;
+  --ink: #e6eff1;
+  --ink-2: #bccbd1;
+  --muted: #8ca1aa;
+  --muted-2: #6e828b;
+  --line: #22343c;
+  --line-strong: #31474f;
+  --primary: #8ad6d3;
+  --primary-2: #5cbdb9;
+  --primary-3: #0a2c3c;
+  --primary-soft: #12333a;
+  --primary-softer: #0f2830;
+  --accent: #e0b45c;
+  --accent-soft: #3a2f1a;
+  --green: #3fc295;
+  --green-deep: #7ce0b8;
+  --green-soft: #0f2f27;
+  --amber: #e3a45c;
+  --amber-soft: #332514;
+  --rose: #ef8d9c;
+  --rose-soft: #361a21;
+  --blue: #6fb9de;
+  --blue-soft: #122b38;
+  --slate: #a9bcc5;
+  --slate-soft: #1a2a31;
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 10px 28px -16px rgba(0, 0, 0, 0.75);
+  --shadow-lg: 0 28px 70px -34px rgba(0, 0, 0, 0.9);
+}
+
+html[data-theme='dark'] body {
+  background:
+    radial-gradient(circle at 100% 0%, rgba(224, 180, 92, 0.07), transparent 32rem),
+    radial-gradient(circle at 0% 10%, rgba(92, 189, 185, 0.07), transparent 28rem),
+    var(--bg);
+}
+
+html[data-theme='dark'] ::selection {
+  background: #4a3a1c;
+  color: #f4e6c8;
+}
+
+/* Solid primary surfaces keep a deep teal so white text stays readable. */
+html[data-theme='dark'] .btn--primary,
+html[data-theme='dark'] .btn--primary:hover:not(:disabled),
+html[data-theme='dark'] .icon-btn--solid,
+html[data-theme='dark'] .splash__mark,
+html[data-theme='dark'] .brand__mark {
+  background: linear-gradient(135deg, #1b757a, #0e4a54);
+  color: #fff;
+}
+
+html[data-theme='dark'] .app-header {
+  border-bottom-color: rgba(34, 52, 60, 0.85);
+  background: rgba(8, 17, 22, 0.86);
+}
+
+html[data-theme='dark'] .card {
+  border-color: var(--line);
+}
+
+html[data-theme='dark'] .bottom-nav {
+  border-top-color: var(--line);
+  background: rgba(8, 17, 22, 0.94);
+  box-shadow: 0 -10px 30px -22px rgba(0, 0, 0, 0.9);
+}
+
+html[data-theme='dark'] .page-note,
+html[data-theme='dark'] .control-bar,
+html[data-theme='dark'] .filter-panel,
+html[data-theme='dark'] .permit-intro__icon,
+html[data-theme='dark'] .empty {
+  border-color: var(--line);
+  background: rgba(255, 255, 255, 0.035);
+}
+
+html[data-theme='dark'] .permit-box.is-open {
+  border-color: rgba(224, 180, 92, 0.4);
+  background: #1a1710;
+}
+
+html[data-theme='dark'] .summary-strip__item--green {
+  border-color: rgba(63, 194, 149, 0.28);
+  background: linear-gradient(135deg, var(--surface-2), var(--green-soft));
+}
+
+html[data-theme='dark'] .summary-strip__item--amber {
+  border-color: rgba(227, 164, 92, 0.28);
+  background: linear-gradient(135deg, var(--surface-2), var(--amber-soft));
+}
+
+html[data-theme='dark'] .sync-panel__visual--saved {
+  border-color: rgba(63, 194, 149, 0.3);
+  background: var(--green-soft);
+}
+
+html[data-theme='dark'] .sync-panel__visual--saving,
+html[data-theme='dark'] .sync-panel__visual--loading {
+  border-color: rgba(111, 185, 222, 0.3);
+  background: var(--blue-soft);
+}
+
+html[data-theme='dark'] .sync-panel__visual--error {
+  border-color: rgba(239, 141, 156, 0.3);
+  background: var(--rose-soft);
+}
+
+html[data-theme='dark'] .sync-panel__visual--offline {
+  border-color: rgba(227, 164, 92, 0.3);
+  background: var(--amber-soft);
+}
+
+html[data-theme='dark'] .auth {
+  background:
+    radial-gradient(circle at 85% 0%, rgba(92, 189, 185, 0.12), transparent 30rem),
+    var(--bg);
+}
+
+html[data-theme='dark'] .auth__intro {
+  background:
+    radial-gradient(circle at 15% 8%, rgba(224, 180, 92, 0.14), transparent 16rem),
+    linear-gradient(150deg, #113a44, #071b23 75%);
+}
+
+html[data-theme='dark'] .splash {
+  background:
+    radial-gradient(circle at 50% 30%, rgba(224, 180, 92, 0.1), transparent 20rem),
+    linear-gradient(160deg, var(--surface-2), var(--bg));
+}
+
+html[data-theme='dark'] .theme-toggle {
+  color: var(--accent);
+}
+
+html[data-theme='dark'] .cmdk-overlay {
+  background: rgba(2, 8, 11, 0.72);
+}
+
+html[data-theme='dark'] .cmdk-item.is-active,
+html[data-theme='dark'] .cmdk-chip.is-active,
+html[data-theme='dark'] .filter-check:has(input:checked) {
+  border-color: rgba(92, 189, 185, 0.32);
+}
+
+html[data-theme='dark'] .employee-card.is-selected,
+html[data-theme='dark'] .person-row.is-selected,
+html[data-theme='dark'] .bulk-bar {
+  border-color: rgba(92, 189, 185, 0.28);
+}
+
+html[data-theme='dark'] .bulk-names li {
+  border-bottom-color: var(--line);
+}
+
+/* ---------- Print stays light ---------- */
+
+html[data-theme='dark'] .print-wrap {
+  --bg: #edf3f4;
+  --bg-deep: #e3ecee;
+  --surface: #ffffff;
+  --surface-2: #f6fafb;
+  --surface-3: #eef5f6;
+  --ink: #152b36;
+  --ink-2: #3d5561;
+  --muted: #748791;
+  --muted-2: #93a4ad;
+  --line: #dbe7ea;
+  --line-strong: #c6d7db;
+  --primary: #0d3b4f;
+  --primary-2: #146166;
+  --primary-3: #0a2c3c;
+  --primary-soft: #e4f1f1;
+  --primary-softer: #f0f8f8;
+  --accent: #d9a441;
+  --accent-soft: #fbf0d9;
+  --green: #1b8b61;
+  --green-deep: #146a4a;
+  --green-soft: #e7f6ee;
+  --amber: #b96a17;
+  --amber-soft: #fdf0df;
+  --rose: #b34658;
+  --rose-soft: #fcecef;
+  --blue: #2a6f97;
+  --blue-soft: #e8f2f8;
+  --slate: #5a6f7b;
+  --slate-soft: #eaf0f3;
+  color: var(--ink);
+}
+
+@media print {
+  html[data-theme='dark'] {
+    --bg: #ffffff;
+    --bg-deep: #ffffff;
+    --surface: #ffffff;
+    --surface-2: #ffffff;
+    --surface-3: #f4f7f8;
+    --ink: #000000;
+    --ink-2: #1f323b;
+    --muted: #4f626c;
+    --muted-2: #7a8b93;
+    --line: #c9d6da;
+    --line-strong: #aebfc5;
+    --primary: #0d3b4f;
+    --primary-2: #146166;
+    --primary-soft: #e4f1f1;
+    --primary-softer: #f0f8f8;
+    --green: #1b8b61;
+    --green-deep: #146a4a;
+    --green-soft: #e7f6ee;
+    --amber: #b96a17;
+    --amber-soft: #fdf0df;
+    --rose: #b34658;
+    --rose-soft: #fcecef;
+    --blue: #2a6f97;
+    --blue-soft: #e8f2f8;
+    --slate: #5a6f7b;
+    --slate-soft: #eaf0f3;
+  }
+
+  html[data-theme='dark'] body,
+  html[data-theme='dark'] .print-wrap {
+    background: #ffffff !important;
+    color: #000000;
+  }
+}

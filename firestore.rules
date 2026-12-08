@@ -1,0 +1,28 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Access is granted only to accounts listed in the top-level `admins`
+    // collection. The app never writes to `admins`; add the owner and the
+    // second user manually from the Firebase console (document ID = Auth UID).
+    function isAdmin() {
+      return request.auth != null
+        && exists(/databases/$(database)/documents/admins/$(request.auth.uid));
+    }
+
+    // The whole application state lives in one document.
+    match /apps/leave-system/state/{documentId} {
+      allow read, write: if isAdmin();
+    }
+
+    // Managed from the Firebase console only.
+    match /admins/{uid} {
+      allow read, write: if false;
+    }
+
+    // Deny everything else.
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}

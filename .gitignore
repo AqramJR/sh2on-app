@@ -1,0 +1,56 @@
+# Dependencies and build output
+node_modules
+dist
+dist-ssr
+.firebase
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Generated review artifacts (screenshots, PDFs, reports)
+artifacts/
+install-*.png
+
+# Operational data exports and backups (contain real employee data)
+*.xlsx
+*.xls
+*.csv
+*.pdf
+backups/
+
+# Offline workbook shipped with the app (required by the Settings download)
+!public/excel/leave-system-full.xlsx
+
+# Local build/validation scratch files
+tmp/
+
+# Python bytecode from workbook tooling
+__pycache__/
+*.pyc
+
+# Apps Script local project binding (if clasp is used)
+.clasp.json
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+Thumbs.db
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
